@@ -51,7 +51,7 @@ uv run --locked python lab4.py \
 ```math
 \begin{aligned}
 \alpha_c &= \max_{w\in W_c}\lvert w\rvert,\\
-r &= \frac{\max_c \alpha_c}{\operatorname{median}_c \alpha_c}.
+r &= \frac{\max_c \alpha_c}{\mathrm{median}_c\,\alpha_c}.
 \end{aligned}
 ```
 
